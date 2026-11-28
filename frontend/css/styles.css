@@ -246,7 +246,10 @@ select {
 }
 
 .gross-row {
-  padding-top: 6px;
+  margin-top: 6px;
+  padding: 6px 10px;
+  background: #fde047;
+  border-radius: var(--radius-sm);
 }
 
 .gross-row dt {
@@ -258,9 +261,6 @@ select {
   font-size: 1.15rem;
   font-weight: 700;
   color: var(--color-accent);
-  background: #fde047;
-  padding: 2px 8px;
-  border-radius: var(--radius-sm);
 }
 
 .deductible-row {
