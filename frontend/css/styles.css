@@ -134,21 +134,19 @@ select {
   gap: 9px;
   margin-top: 20px;
   width: 100%;
-  padding: 14px 16px;
+  padding: 13px 16px;
   box-sizing: border-box;
   font-family: inherit;
   font-size: 0.95rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
+  font-weight: 600;
   text-align: center;
   text-decoration: none;
   color: #ffffff;
-  background: linear-gradient(135deg, var(--color-success-light), var(--color-success));
+  background: var(--color-accent);
   border: none;
   border-radius: var(--radius-sm);
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(21, 128, 61, 0.3);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: background 0.15s ease, transform 0.05s ease;
 }
 
 .proposal-icon {
@@ -160,21 +158,14 @@ select {
 .create-proposal-btn::after {
   content: '\2192';
   font-size: 1.05rem;
-  transition: transform 0.15s ease;
 }
 
 .create-proposal-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(21, 128, 61, 0.4);
-}
-
-.create-proposal-btn:hover::after {
-  transform: translateX(3px);
+  background: #1c3aa3;
 }
 
 .create-proposal-btn:active {
-  transform: translateY(0);
-  box-shadow: 0 3px 10px rgba(21, 128, 61, 0.3);
+  transform: translateY(1px);
 }
 
 .breakdown-panel {
