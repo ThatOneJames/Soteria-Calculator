@@ -258,6 +258,9 @@ select {
   font-size: 1.15rem;
   font-weight: 700;
   color: var(--color-accent);
+  background: #fde047;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
 }
 
 .deductible-row {
