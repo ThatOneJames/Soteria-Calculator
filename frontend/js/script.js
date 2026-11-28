@@ -1,9 +1,12 @@
 const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.protocol === 'file:';
-// NOTE: HTTPS on soteriacalc.runasp.net was not responding as of this commit
-// (TLS handshake reset) - only http:// worked. Once MonsterASP's SSL cert is
-// live, this should be switched back to https:// or the Firebase-hosted
-// frontend (served over HTTPS) will be blocked from calling it (mixed content).
-const API_BASE_URL = isLocal ? 'http://localhost:5024' : 'http://soteriacalc.runasp.net';
+// Production traffic goes through a Cloudflare Worker (see cloudflare-worker/proxy.js)
+// that proxies to the MonsterASP backend over plain HTTP server-side, since
+// soteriacalc.runasp.net doesn't serve valid HTTPS yet. Switch this straight to
+// https://soteriacalc.runasp.net once MonsterASP's SSL is working, and the
+// Worker can be retired.
+const API_BASE_URL = isLocal
+  ? 'http://localhost:5024'
+  : 'https://cold-dream-dd6e.deocampojamesfrancis31.workers.dev';
 
 const form = document.getElementById('rate-form');
 const errorEl = document.getElementById('form-error');
