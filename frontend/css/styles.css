@@ -127,11 +127,11 @@ select {
 
 /* ---- Breakdown panel ---- */
 
-.create-policy-btn {
+.create-proposal-btn {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 9px;
   margin-top: 20px;
   width: 100%;
   padding: 14px 16px;
@@ -151,22 +151,28 @@ select {
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.create-policy-btn::after {
+.proposal-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.create-proposal-btn::after {
   content: '\2192';
   font-size: 1.05rem;
   transition: transform 0.15s ease;
 }
 
-.create-policy-btn:hover {
+.create-proposal-btn:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(21, 128, 61, 0.4);
 }
 
-.create-policy-btn:hover::after {
+.create-proposal-btn:hover::after {
   transform: translateX(3px);
 }
 
-.create-policy-btn:active {
+.create-proposal-btn:active {
   transform: translateY(0);
   box-shadow: 0 3px 10px rgba(21, 128, 61, 0.3);
 }
