@@ -1,4 +1,9 @@
-const API_BASE_URL = 'http://localhost:5024';
+const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.protocol === 'file:';
+// NOTE: HTTPS on soteriacalc.runasp.net was not responding as of this commit
+// (TLS handshake reset) - only http:// worked. Once MonsterASP's SSL cert is
+// live, this should be switched back to https:// or the Firebase-hosted
+// frontend (served over HTTPS) will be blocked from calling it (mixed content).
+const API_BASE_URL = isLocal ? 'http://localhost:5024' : 'http://soteriacalc.runasp.net';
 
 const form = document.getElementById('rate-form');
 const errorEl = document.getElementById('form-error');
