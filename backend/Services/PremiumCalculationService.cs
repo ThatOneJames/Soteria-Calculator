@@ -35,6 +35,7 @@ public class PremiumCalculationService : IPremiumCalculationService
         ["VAN"] = 3000m,
         ["COMPACT SUV"] = 3000m,
         ["UV"] = 3000m,
+        ["TRUCK"] = 3000m,
     };
 
     private static readonly Dictionary<string, decimal> PersonalAccidentSumInsuredByBodyType = new(StringComparer.OrdinalIgnoreCase)
@@ -45,6 +46,7 @@ public class PremiumCalculationService : IPremiumCalculationService
         ["VAN"] = 500000m,
         ["COMPACT SUV"] = 250000m,
         ["UV"] = 350000m,
+        ["TRUCK"] = 500000m,
     };
 
     public PremiumResponse Calculate(PremiumRequest request)

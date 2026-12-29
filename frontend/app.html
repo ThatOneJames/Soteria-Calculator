@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Soteria Rate Calculator — Android App</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><text y=%2213%22 font-size=%2214%22>%E2%82%B1</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="css/styles.css" />
+<style>
+  .app-panel {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 24px 32px 48px;
+  }
+  .app-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+    padding: 28px 32px 24px;
+  }
+  .app-card h2 {
+    margin: 0 0 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+  .app-card p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--color-ink-light);
+  }
+  .download-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 18px;
+    width: 100%;
+    padding: 13px 16px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    background: var(--color-accent);
+    border: none;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+  }
+  .download-btn:hover {
+    background: #1c3aa3;
+  }
+  .steps {
+    margin: 18px 0 0;
+    padding-left: 20px;
+    font-size: 0.85rem;
+    color: var(--color-ink-light);
+    line-height: 1.6;
+  }
+  .version-note {
+    margin-top: 16px;
+    font-size: 0.78rem;
+    color: var(--color-ink-light);
+  }
+</style>
+</head>
+<body>
+<header class="app-header">
+  <h1>Soteria Rate Calculator — Android App</h1>
+</header>
+
+<main class="app-panel">
+  <section class="app-card">
+    <h2>Download for Android</h2>
+    <p>
+      Offline rate calculator for agents. No internet connection is required to
+      calculate premiums once installed.
+    </p>
+
+    <a class="download-btn" href="https://github.com/ThatOneJames/Soteria-Calculator/releases/download/android-v1.1.0/soteria-calculator.apk" download>
+      Download APK
+    </a>
+
+    <ol class="steps">
+      <li>Tap <strong>Download APK</strong> above on your Android phone.</li>
+      <li>Open the downloaded file. If prompted, allow "Install unknown apps" for your browser.</li>
+      <li>Tap <strong>Install</strong>, then open the app.</li>
+    </ol>
+
+    <p class="version-note">Version 1.1 · Works fully offline</p>
+  </section>
+</main>
+</body>
+</html>
